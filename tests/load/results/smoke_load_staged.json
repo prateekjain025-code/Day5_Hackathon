@@ -1,0 +1,104 @@
+{
+  "tool": "python-httpx smoke driver (NOT k6/JMeter)",
+  "target": "http://localhost:8000",
+  "generated": 1796464646.5754097,
+  "stages": [
+    {
+      "vus": 10,
+      "seconds": 15,
+      "requests": 685,
+      "rps": 45.7,
+      "error_rate_pct": 0.0,
+      "p50_ms": 26.0,
+      "p95_ms": 946.7,
+      "p99_ms": 1125.3,
+      "cache_hit_pct": 96.4,
+      "hop_throttled": 0,
+      "degraded": 0,
+      "circuit_states": {
+        "closed": 685
+      }
+    },
+    {
+      "vus": 40,
+      "seconds": 20,
+      "requests": 2181,
+      "rps": 109.0,
+      "error_rate_pct": 0.0,
+      "p50_ms": 261.1,
+      "p95_ms": 336.3,
+      "p99_ms": 529.2,
+      "cache_hit_pct": 100.0,
+      "hop_throttled": 0,
+      "degraded": 0,
+      "circuit_states": {
+        "closed": 2181
+      }
+    },
+    {
+      "vus": 100,
+      "seconds": 25,
+      "requests": 2514,
+      "rps": 100.6,
+      "error_rate_pct": 0.0,
+      "p50_ms": 849.3,
+      "p95_ms": 970.6,
+      "p99_ms": 2842.3,
+      "cache_hit_pct": 95.8,
+      "hop_throttled": 2468,
+      "degraded": 0,
+      "circuit_states": {
+        "closed": 2514
+      }
+    }
+  ],
+  "server_side": {
+    "sre": {
+      "circuit": "closed",
+      "p95_ms": 587.6,
+      "error_rate": 0.0,
+      "inflight": 0,
+      "llm_429_30s": 0,
+      "cosmos_throttle_30s": 0,
+      "mcp_timeouts_30s": 0,
+      "faults": {
+        "latency_ms": 0,
+        "rate_limit": false,
+        "cosmos_throttle": false,
+        "error_rate": 0.0,
+        "mcp_delay_s": 0.0
+      },
+      "recent_alerts": [
+        {
+          "type": "hop_throttle",
+          "detail": "inflight=49 high load",
+          "ts": 1796464621.388492
+        },
+        {
+          "type": "hop_throttle",
+          "detail": "inflight=82 high load",
+          "ts": 1796464631.4062269
+        },
+        {
+          "type": "hop_throttle",
+          "detail": "inflight=77 high load",
+          "ts": 1796464641.419307
+        }
+      ]
+    },
+    "cache": {
+      "backend": "fakeredis",
+      "hits": 5250,
+      "misses": 130,
+      "hit_ratio": 0.976,
+      "subgraph_hits": 98
+    },
+    "tokens": {
+      "queries": 5380,
+      "baseline_tokens": 15807531,
+      "optimized_tokens": 126424,
+      "cumulative_reduction_pct": 99.2,
+      "pruning_only_reduction_pct": 53.4
+    }
+  }
+}

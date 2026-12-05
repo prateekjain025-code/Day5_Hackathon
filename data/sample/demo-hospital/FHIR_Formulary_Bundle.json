@@ -1,0 +1,87 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "id": "formulary-bundle-1",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "MedicationKnowledge",
+        "id": "mk-warfarin",
+        "code": {
+          "coding": [
+            {
+              "system": "RxNorm",
+              "code": "11289",
+              "display": "Warfarin"
+            }
+          ]
+        },
+        "contraindication": [
+          {
+            "display": "Atrial fibrillation with active major bleeding"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationKnowledge",
+        "id": "mk-metformin",
+        "code": {
+          "coding": [
+            {
+              "system": "RxNorm",
+              "code": "6809",
+              "display": "Metformin"
+            }
+          ]
+        },
+        "contraindication": [
+          {
+            "display": "CKD stage 4"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationKnowledge",
+        "id": "mk-apixaban",
+        "code": {
+          "coding": [
+            {
+              "system": "RxNorm",
+              "code": "1364430",
+              "display": "Apixaban"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pt-9001",
+        "name": [
+          {
+            "text": "Patient Name: Ravi Kumar Sharma"
+          }
+        ],
+        "identifier": [
+          {
+            "value": "MRN: MRN-4471829"
+          }
+        ],
+        "telecom": [
+          {
+            "value": "ravi.sharma@example.com"
+          },
+          {
+            "value": "555-123-4567"
+          }
+        ],
+        "note": "SSN 123-45-6789 DOB: 1971-03-04 Aadhaar 1234 5678 9012. Synthetic test record."
+      }
+    }
+  ]
+}

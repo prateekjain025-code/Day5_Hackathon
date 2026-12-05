@@ -1,0 +1,72 @@
+{
+  "tool": "python-httpx smoke driver (NOT k6/JMeter)",
+  "target": "http://localhost:8000",
+  "generated": 1796464687.8939188,
+  "stages": [
+    {
+      "vus": 20,
+      "seconds": 10,
+      "requests": 965,
+      "rps": 96.5,
+      "error_rate_pct": 0.0,
+      "p50_ms": 100.2,
+      "p95_ms": 192.7,
+      "p99_ms": 482.0,
+      "cache_hit_pct": 96.7,
+      "hop_throttled": 0,
+      "degraded": 0,
+      "circuit_states": {
+        "closed": 965
+      }
+    },
+    {
+      "vus": 80,
+      "seconds": 30,
+      "requests": 2923,
+      "rps": 97.4,
+      "error_rate_pct": 0.0,
+      "p50_ms": 653.9,
+      "p95_ms": 718.1,
+      "p99_ms": 3079.6,
+      "cache_hit_pct": 96.7,
+      "hop_throttled": 2877,
+      "degraded": 0,
+      "circuit_states": {
+        "closed": 2923
+      }
+    }
+  ],
+  "server_side": {
+    "sre": {
+      "circuit": "closed",
+      "p95_ms": 0.0,
+      "error_rate": 0.0,
+      "inflight": 0,
+      "llm_429_30s": 0,
+      "cosmos_throttle_30s": 0,
+      "mcp_timeouts_30s": 0,
+      "faults": {
+        "latency_ms": 0,
+        "rate_limit": false,
+        "cosmos_throttle": false,
+        "error_rate": 0.0,
+        "mcp_delay_s": 0.0
+      },
+      "recent_alerts": []
+    },
+    "cache": {
+      "backend": "fakeredis",
+      "hits": 0,
+      "misses": 0,
+      "hit_ratio": 0.0,
+      "subgraph_hits": 0
+    },
+    "tokens": {
+      "queries": 9268,
+      "baseline_tokens": 24156070,
+      "optimized_tokens": 251072,
+      "cumulative_reduction_pct": 99.0,
+      "pruning_only_reduction_pct": 54.2
+    }
+  }
+}

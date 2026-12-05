@@ -1,0 +1,7 @@
+.git
+.env
+__pycache__
+data/snapshots
+data/telemetry
+graphify-out
+tests/load/results
